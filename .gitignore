@@ -1,0 +1,7 @@
+**/__pycache__/
+.venv/
+.env*
+*review.png
+*.csv
+*.json
+*.sqlite*

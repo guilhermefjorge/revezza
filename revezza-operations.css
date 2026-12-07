@@ -1,0 +1,45 @@
+@media screen {
+  .schedule-commands { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+  .publication-state { display:block; margin-top:4px; font-size:12px; color:#4c6352; }
+  .ops-date-bar { display:flex; align-items:center; flex-wrap:wrap; gap:12px; padding:12px 0; margin-bottom:16px; border-bottom:1px solid var(--line); }
+  .ops-date-bar span { color:var(--muted); font-size:12px; }
+  .ops-layout { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(230px,1fr); gap:24px; align-items:start; }
+  .ops-roster { padding-top:12px; border-top:2px solid #617b65; }
+  .ops-roster-row { display:grid; grid-template-columns:1fr 1fr minmax(80px,auto) auto; align-items:center; gap:10px; border-top:1px solid var(--line); padding:12px 0; }
+  .ops-roster-row small { display:block; }
+  .ops-roster-row span { font-size:12px; color:#4e6656; }
+  .ops-incidents { padding:20px; background:#eadfc7; border:1px solid #d4c4a1; border-radius:8px; }
+  .ops-incidents article { margin:12px 0; padding-top:12px; border-top:1px solid #d4c4a1; }
+  .ops-incidents article p { margin:4px 0 8px; }
+  .candidate-list > div { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:42px; border-top:1px solid var(--line); padding:4px 0; }
+  .revision-list { list-style:none; padding:0; display:grid; gap:7px; }
+  .template-check { display:flex; align-items:center; gap:8px; }
+  #saveTemplate .template-check { display:flex; }
+  .template-check input[type=checkbox] { min-height:auto; }
+  .budget-summary { display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; background:#2d4c40; color:#f5f1e6; border-radius:10px; padding:21px; margin-bottom:24px; }
+  .budget-summary strong { display:block; font-size:clamp(29px,4vw,52px); font-weight:600; font-variant-numeric:tabular-nums; line-height:1.2; }
+  .budget-summary small { color:#e2e9d9; }
+  .budget-panel { margin-bottom:24px; padding:14px 0 8px; border-top:2px solid #a8b4a2; }
+  .budget-panel table { background:#f3f0e5; }
+  .budget-panel table th { background:#d7dfd1; }
+  .budget-panel tbody th { background:#efece0; }
+  .budget-panel .row h2 { margin-bottom:0; }
+  .budget-panel .row { margin-bottom:12px; }
+  .proposal-cost { margin-top:16px; padding-top:10px; border-top:1px solid var(--line); }
+  .proposal-cost > button { margin-top:10px; }
+  .csv-example { white-space:pre-wrap; overflow-wrap:anywhere; padding:10px; background:#e7e5d8; }
+  #salesFile { width:100%; }
+
+  @media(max-width:1060px) {
+    .ops-layout { grid-template-columns:minmax(0,1fr); }
+  }
+  @media(max-width:660px) {
+    [data-view=schedule] .page-heading { align-items:flex-start; flex-direction:column; }
+    .schedule-commands { justify-content:flex-start; }
+    .ops-roster-row { grid-template-columns:1fr 1fr; }
+    .ops-roster-row button { justify-self:start; }
+    .budget-summary .row { gap:8px; }
+  }
+}
+
+@media print { .schedule-commands, .publication-state { display:none!important; } }
